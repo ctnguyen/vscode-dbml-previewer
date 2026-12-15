@@ -1,9 +1,9 @@
 {
-  "name": "dbml-previewer",
-  "displayName": "DBML Previewer",
+  "name": "dbml-previewer-localauthor",
+  "displayName": "DBML Previewer LocalAuthor",
   "description": "Transform DBML files into interactive visual database diagrams with drag-and-drop tables, relationship tooltips, multi-schema support, and real-time preview updates",
   "version": "1.7.1",
-  "publisher": "rizkykurniawan",
+  "publisher": "localauthor",
   "author": {
     "name": "Rizky Kurniawan",
     "email": "contact.rizkykurniawan@gmail.com"

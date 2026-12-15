@@ -348,6 +348,22 @@ npm install && npm run build
 
 **Architecture:** React + React Flow + DBML Core + Dagre Layout
 
+### Local test edition
+
+Build from a committed snapshot to keep local fixtures out of the VSIX. Disable
+the regular edition in your test profile, then run:
+
+```bash
+package_dir=$(mktemp -d) && git archive HEAD | tar -x -C "$package_dir" && (cd "$package_dir" && npm ci && npm exec --yes --package=@vscode/vsce -- vsce package --no-yarn)
+code --install-extension "$package_dir"/dbml-previewer-localauthor-*.vsix --force
+```
+
+Open a scratch DBML file and run **Preview DBML**. The installed extension ID is
+`localauthor.dbml-previewer-localauthor`.
+
+To test another PR, cherry-pick the packaging commit from `local/author` onto a
+disposable branch at the PR tip. Keep the packaging commit and VSIX local.
+
 ## Contributing
 
 Love this extension? Help make it even better:
